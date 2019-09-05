@@ -2,6 +2,9 @@
 1.添加京东cps的引用 参考https://union.jd.com/manager/appMng(需要登录)
    如果不需要app直接跳转京东app(这个过程可以在demo中打开商品列表，打开京东的商品点击自买省体验 手机需要安装京东app),可以不用去京东注册，直接引用demo中的京东cps项目(名称是812d2a20aa5eee77bb7972c9daa28c4a).
     在京东cps上注册app的相关截图如下:
+     ![](https://note.youdao.com/yws/public/resource/37c9098c47ccba74a32fa62d9b1ef146/xmlnote/8E6BBAB538764B2CA8964E3A5384F66F/70568)
+  
+![](https://note.youdao.com/yws/public/resource/37c9098c47ccba74a32fa62d9b1ef146/xmlnote/8B85FD5AAC1C455BA42546C25FA88A69/70570)
 
 2.添加第三方组件的引用.            参考demo中build.gradle
 
