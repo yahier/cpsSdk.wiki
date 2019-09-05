@@ -35,8 +35,20 @@
   跳转到商品列表页面  
   Intent intentGoods = new Intent(this, CpsGoodsListAct.class);   
   intentGoods.putExtra("nickName", "bingo");//用户昵称示例  
-  startActivity(intentGoods);\n
-    
+  startActivity(intentGoods);
+
+  跳转到订单页面  
+  Intent intentOrderList = new Intent(this, CpsOrderListAct.class);  
+   startActivity(intentOrderList);  
+
+   跳转到账单列表页面  
+   Intent intentBillList = new Intent(this, CpsBillListAct.class);  
+   startActivity(intentBillList);  
+
+   跳转到账户主页  
+   Intent intentWithDraw = new Intent(this, CpsWithdrawMainAct.class);  
+   intentWithDraw.putExtra("nickName", "bingo");  //用户昵称示例 
+   startActivity(intentWithDraw);
 
 
 
