@@ -60,4 +60,6 @@
 
 3.无论是否在京东注册app,都必须要引用京东的cps模块 京东appKey,appSecret传参是可选的。
 
- 4.sdk中使用了glide okhttp3 微信，代码混淆可以参考demo中 proguard-rules.pro文件
+4.sdk中使用了glide okhttp3 微信，代码混淆可以参考demo中 proguard-rules.pro文件  
+
+5.使用到的Activity文件，需要在manifest文件中注册。
