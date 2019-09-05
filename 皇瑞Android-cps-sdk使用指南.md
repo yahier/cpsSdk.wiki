@@ -32,6 +32,11 @@
         CpsDataInit.setOrderListParams(true, null);
 
 4.实现页面跳转.                           参考demoTestActivity
+  跳转到商品列表页面
+  Intent intentGoods = new Intent(this, CpsGoodsListAct.class);
+  intentGoods.putExtra("nickName", "bingo");//用户昵称示例
+  startActivity(intentGoods);
+    
 
 
 
