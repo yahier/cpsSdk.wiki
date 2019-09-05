@@ -16,7 +16,7 @@
       CpsDataInit.initWxData(getContext(), "wx20bab5a1c1c013af");
 
       //【可选】初始化京东cps数据，参数分别是Application类对象,京东平台注册的appkey appSecret，和注册结果回调。实现直接跳转京东app功能 如果没有在京东上注册app,可以不用初始化此项
-      CpsDataInit.initJDCps(Application, "5309751011132626902807a6bea79d70", "d8385c94ab534200b63a96d6375fe66d", new CpsDataInit.OnJDcpsInitListener() {
+      CpsDataInit.initJDCps(application, "5309751011132626902807a6bea79d70", "d8385c94ab534200b63a96d6375fe66d", new CpsDataInit.OnJDcpsInitListener() {
           @Override
           public void onResult(boolean b, String s) {
               Log.e("京东初始化", b + " " + s);
@@ -61,3 +61,5 @@
 4.sdk中使用了glide okhttp3 微信，代码混淆可以参考demo中 proguard-rules.pro文件  
 
 5.使用到的Activity文件，需要在manifest文件中注册。
+
+6.初始化数据，推荐放在Application的onCreate方法中
