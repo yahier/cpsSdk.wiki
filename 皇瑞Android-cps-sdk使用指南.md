@@ -31,7 +31,7 @@
         //【可选】初始化订单列表页面样式，第一个参数表示是否显示按钮，第二个按钮表示按钮文案 请查看demo订单列表页面
         CpsDataInit.setOrderListParams(true, null);
 
-#### 4.实现页面跳转.                           参考demoTestActivity  
+#### 4.实现页面跳转.     参考demo的TestActivity文件，示例如下    
   跳转到商品列表页面  
   Intent intentGoods = new Intent(this, CpsGoodsListAct.class);   
   intentGoods.putExtra("nickName", "bingo");//用户昵称示例  
@@ -56,7 +56,7 @@
 ## 注意事项
 1.minSdkVersion是19  参考demo config.gradle文件
 
-2.由于sdk中使用了java8的lambda表达式，所以需要在构建文件中申明     javaVersion1.8.  参考app模块的build.gradle文件
+2.由于sdk中使用了java8的lambda表达式，所以需要在构建文件中申明   javaVersion1.8.  参考app模块的build.gradle文件
 
 3.无论是否在京东注册app,都必须要引用京东的cps模块 京东appKey,appSecret传参是可选的。
 
