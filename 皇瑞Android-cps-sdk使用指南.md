@@ -3,12 +3,12 @@
    如果不需要app直接跳转京东app(这个过程可以在demo中打开商品列表，打开京东的商品点击自买省体验 手机需要安装京东app),可以不用去京东注册，直接引用demo中的京东cps项目(名称是812d2a20aa5eee77bb7972c9daa28c4a).
     在京东cps上注册app的相关截图如下:
 
-2.**添加**第三方组件的引用.            参考demo中build.gradle
+2.添加第三方组件的引用.            参考demo中build.gradle
 
 3.设置初始化数据和下拉样式.     参考demo中的MyApplication
   其中初始化数据包括皇瑞数据【appKey,appSecret,和自定义参数，商品列表参数，订   单列表参数】，微信的appId,京东数据【京东appKey ,京东appSecret】详细注释请查看demo中MyApplication类的initCpsData方法
 
-      //**必传** 初始化皇瑞cps数据,参数分别是isDebug,app在皇瑞平台的appKey,appSecret和自定义参数
+      **必传** 初始化皇瑞cps数据,参数分别是isDebug,app在皇瑞平台的appKey,appSecret和自定义参数
       CpsDataInit.init(true, "5E55FB38", "F43C77255E55FB385608A2341D1F4FEE", "hrsdk-android");
 
       //初始化微信数据 第二个参数是app的wxAppId 若不传此数据。商品详情页面不能分享
