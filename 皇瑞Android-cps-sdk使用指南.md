@@ -31,8 +31,8 @@
         //【可选】初始化订单列表页面样式，第一个参数表示是否显示按钮，第二个按钮表示按钮文案 请查看demo订单列表页面
         CpsDataInit.setOrderListParams(true, null);
 
-4.实现页面跳转.                           参考demoTestActivity
-  跳转到商品列表页面 
+4.实现页面跳转.                           参考demoTestActivity  
+  跳转到商品列表页面  
   Intent intentGoods = new Intent(this, CpsGoodsListAct.class); 
   intentGoods.putExtra("nickName", "bingo");//用户昵称示例 
   startActivity(intentGoods);\n
