@@ -19,7 +19,6 @@
 
       CpsDataInit.initJDCps(this, "5309751011132626902807a6bea79d70", "d8385c94ab534200b63a96d6375fe66d", new 
 CpsDataInit.OnJDcpsInitListener() {
-
           @Override
           public void onResult(boolean b, String s) {
               Log.e("京东初始化", b + " " + s);
