@@ -7,7 +7,7 @@
 
 3.设置初始化数据和下拉样式.     参考demo中的MyApplication
   其中初始化数据包括皇瑞数据【appKey,appSecret,和自定义参数，商品列表参数，订   单列表参数】，微信的appId,京东数据【京东appKey ,京东appSecret】详细注释请查看demo中MyApplication类的initCpsData方法
-      //初始化微信数据
+   初始化微信数据
       CpsDataInit.initWxData(getContext(), "wx20bab5a1c1c013af");
       //初始化皇瑞cps数据
       CpsDataInit.init(true, "5E55FB38", "F43C77255E55FB385608A2341D1F4FEE", "hrsdk-android");
