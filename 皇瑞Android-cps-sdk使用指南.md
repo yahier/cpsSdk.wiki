@@ -45,7 +45,7 @@
 
    跳转到账户主页  
    Intent intentWithDraw = new Intent(this, CpsWithdrawMainAct.class);  
-   intentWithDraw.putExtra("nickName", "bingo");  //用户昵称示例 
+   intentWithDraw.putExtra("nickName", "bingo");  //用户昵称示例   
    startActivity(intentWithDraw);
 
 
