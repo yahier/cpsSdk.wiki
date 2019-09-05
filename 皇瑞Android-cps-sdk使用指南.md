@@ -14,6 +14,9 @@
 
 ## 注意事项
 1.minSdkVersion是19  参考demo config.gradle文件
+
 2.由于sdk中使用了java8的lambda表达式，所以需要在构建文件中申明     javaVersion1.8.  参考app模块的build.gradle文件
+
 3.无论是否在京东注册app,都必须要引用京东的cps模块 京东appKey,appSecret传参是可选的。
+
 4.sdk中使用了glide okhttp3 微信，代码混淆可以参考demo中 proguard-rules.pro文件
