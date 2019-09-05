@@ -6,7 +6,7 @@
 2.添加第三方组件的引用.            参考demo中build.gradle
 
 3.设置初始化数据和下拉样式.     参考demo中的MyApplication
-   其中初始化数据包括皇瑞数据【appKey,appSecret,和自定义参数，商品列表参数，订   单列表参数】，微信的appId,京东数据【京东appKey ,京东appSecret】详细注释请查看demo中MyApplication类的initCpsData方法
+  其中初始化数据包括皇瑞数据【appKey,appSecret,和自定义参数，商品列表参数，订   单列表参数】，微信的appId,京东数据【京东appKey ,京东appSecret】详细注释请查看demo中MyApplication类的initCpsData方法
       //初始化微信数据
       CpsDataInit.initWxData(getContext(), "wx20bab5a1c1c013af");
       //初始化皇瑞cps数据
