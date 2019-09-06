@@ -1,10 +1,9 @@
 ## 使用步骤
-#### 1.添加京东cps的引用 参考https://union.jd.com/manager/appMng(需要登录)
-   如果不需要app直接跳转京东app(这个过程可以在demo中打开商品列表，打开京东的商品点击自买省体验 手机需要安装京东app),可以不用去京东注册，直接引用demo中的京东cps项目(名称是812d2a20aa5eee77bb7972c9daa28c4a).
-    在京东cps上注册app的相关截图如下:
-     ![](https://note.youdao.com/yws/public/resource/37c9098c47ccba74a32fa62d9b1ef146/xmlnote/8E6BBAB538764B2CA8964E3A5384F66F/70568)
-  
-![](https://note.youdao.com/yws/public/resource/37c9098c47ccba74a32fa62d9b1ef146/xmlnote/8B85FD5AAC1C455BA42546C25FA88A69/70570)
+#### 1.导入京东cps module
+   如果不需要app直接跳转京东app(这个过程可以在demo中打开商品列表，选择一个京东的商品，进入详情，点击自买省按钮 进行体验。 手机需要安装京东app),可以不用去京东注册，直接引用demo中的京东cps项目(名称是812d2a20aa5eee77bb7972c9daa28c4a).
+   如果需要直接跳转京东的功能，需要app在京东联盟上注册，审核后app才有京东联盟的appKeyt,appSecret。  
+    注册需要填写以下信息(由于联盟的性质，请将app这些信息发送给 luxinling@cdoboe.com )  
+    app名称 app包名 功能简介 关键词 应用市场下载地址   certMD5  certSHA (后两项通过安装sdk文件夹下的jd_helper.apk软件后可以获取)
 
 #### 2.添加第三方组件的引用.            参考demo中build.gradle
 
