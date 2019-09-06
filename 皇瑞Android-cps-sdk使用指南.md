@@ -63,3 +63,5 @@
 5.使用到的Activity文件，需要在manifest文件中注册。
 
 6.初始化数据，推荐放在Application的onCreate方法中
+
+7.使用中遇到问题，可以联系 xuziwang@cdoboe.com  18520137573。
