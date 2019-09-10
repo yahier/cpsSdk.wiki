@@ -60,7 +60,7 @@
 
 4.sdk中使用了glide okhttp3 微信，代码混淆可以参考demo中 proguard-rules.pro文件  
 
-5.使用到的Activity文件，需要在manifest文件中注册。
+5.使用到的Activity文件，需要在manifest文件中注册。请参考demo的manifest文件。
 
 6.初始化数据，推荐放在Application的onCreate方法中
 
